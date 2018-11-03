@@ -1,14 +1,22 @@
 # StackView
 
+## Example
 ```
 <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" alignment="top" spacing="30" translatesAutoresizingMaskIntoConstraints="NO" id="eZl-Sb-EGH">
-  <rect key="frame" x="40" y="60" width="295" height="51"/>
+  <rect ...>
   <subviews>
+    ...
   </subviews>
 </stackView>
 ```
 
 ## Defaults
+
+```
+<stackView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="aBN-Ti-5yp">
+  <rect ...>
+</stackView>
+```
 
 `distribution`: `"fill"`   
 `alignment`: `"fill"`
