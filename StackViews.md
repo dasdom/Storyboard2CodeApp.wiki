@@ -18,5 +18,9 @@
 </stackView>
 ```
 
-`distribution`: `"fill"`   
-`alignment`: `"fill"`
+```
+axis: "horizontal"
+spacing: 0
+distribution: "fill" 
+alignment: "fill"
+```
